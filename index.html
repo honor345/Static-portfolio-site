@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onur SÖZERİ | Full-Stack Geliştirici & Yaratıcı Teknoloji Uzmanı</title>
+    <meta name="description"
+        content="Onur SÖZERİ'nin portfolyosu, uçtan uca web çözümleri ve etkileşimli deneyimlere odaklanan üst düzey bir Full-Stack Geliştirici.">
+    <meta property="og:title" content="Onur SÖZERİ | Full-Stack Geliştirici & Yaratıcı Teknoloji Uzmanı">
+    <meta property="og:description"
+        content="Onur SÖZERİ'nin portfolyosu, uçtan uca web çözümleri ve etkileşimli deneyimlere odaklanan üst düzey bir Full-Stack Geliştirici.">
+    <meta property="og:type" content="website">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Background Ambient Glow -->
+    <div class="ambient-background">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">Onur<span>.</span></a>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menüyü aç/kapat">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about">Hakkımda</a>
+                <a href="#skills">Uzmanlık</a>
+                <a href="#projects">Çalışmalar</a>
+                <a href="#experience">Kariyer</a>
+                <a href="#contact" class="btn-primary nav-cta">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content text-reveal">
+                <div class="hero-badge reveal-item" style="--delay: 0.1s">
+                    <span class="pulse-dot"></span> Yeni fırsatlara açık
+                </div>
+                <h1 class="hero-title reveal-item" style="--delay: 0.2s">
+                    Dijital <span class="gradient-text">deneyimler</span><br>
+                    inşa ediyorum.
+                </h1>
+                <p class="hero-subtitle reveal-item" style="--delay: 0.3s">
+                    Ben Onur SÖZERİ. Üst düzey tasarım ile kusursuz, ölçeklenebilir sunucu altyapıları arasındaki köprüyü kuran bir
+                    Full-Stack Geliştirici ve Yaratıcı Teknoloji Uzmanıyım.
+                </p>
+                <div class="hero-actions reveal-item" style="--delay: 0.4s">
+                    <a href="#projects" class="btn-primary">Çalışmalarımı İncele</a>
+                    <a href="#contact" class="btn-secondary">Benimle İletişime Geç</a>
+                </div>
+            </div>
+            <div class="scroll-indicator reveal-item" style="--delay: 0.8s">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Aşağı Kaydır</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Hakkımda</h2>
+                    <p class="section-subtitle">Estetik ve performansı buluşturuyorum</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p>Tasarım ve mühendisliğin kesiştiği noktada çalışıyorum. Performans ve mikro etkileşimlere
+                            olan amansız odaklanmamla, yerel (native) ve birinci sınıf (premium) hissettiren web
+                            deneyimleri geliştiriyorum.</p>
+                        <p>Geçtiğimiz yıllar boyunca, etkileyici arayüzlerden güçlü backend mimarilerine kadar uzanan ölçeklenebilir uçtan uca (full-stack) sistemler
+                            oluşturmak için vizyoner girişimler ve köklü tasarım ajanslarıyla iş birliği yaptım.</p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-num">4+</span>
+                                <span class="stat-label">Yıllık Deneyim</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">10+</span>
+                                <span class="stat-label">Tamamlanan Proje</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Müşteri Memnuniyeti</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual reveal text-reveal" style="--delay: 0.2s">
+                        <div class="glass-card visual-card">
+                            <div class="code-snippet">
+                                <div class="window-controls">
+                                    <i></i><i></i><i></i>
+                                </div>
+                                <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+    <span class="property">name</span>: <span class="string">'Onur SÖZERİ'</span>,
+    <span class="property">focus</span>: [<span class="string">'UI/UX'</span>, <span class="string">'Performans'</span>, <span class="string">'Mimari'</span>],
+    <span class="property">philosophy</span>: <span class="string">'Daha az, ama daha iyi.'</span>,
+    <span class="method">build</span>: <span class="keyword">async</span> () => {
+        <span class="keyword">await</span> <span class="variable">kavramiGerceligeDonustur</span>();
+    }
+};</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Uzmanlık Alanlarım</h2>
+                    <p class="section-subtitle">Geliştirme yaparken kullandığım araç ve teknolojiler</p>
+                </div>
+                <div class="skills-grid reveal-group">
+                    <div class="skill-card glass-card reveal-item" style="--delay: 0.1s">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h3>Uçtan Uca (Full-Stack) Mimari</h3>
+                        <p>PHP ve ASP.NET altyapıları ile MySQL ve TSQL üzerinde yüksek performanslı, ölçeklenebilir veritabanı bağlantılı sistemler tasarlamak.</p>
+                        <div class="tags">
+                            <span>PHP</span><span>ASP.NET</span><span>MySQL</span><span>TSQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card reveal-item" style="--delay: 0.2s">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                        </div>
+                        <h3>Modern Arayüzler & Yapay Zeka</h3>
+                        <p>HTML5, CSS3 ve JavaScript (JS) ile zengin deneyimler tasarlarken, Python ve AI-Agent entegrasyonlarıyla akıllı ve otonom sistemler oluşturmak.</p>
+                        <div class="tags">
+                            <span>Python</span><span>AI-Agent</span><span>JS</span><span>HTML5 & CSS3</span>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card reveal-item" style="--delay: 0.3s">
+                        <div class="skill-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                            </svg>
+                        </div>
+                        <h3>Sistem Yönetimi & Gelişmiş API'lar</h3>
+                        <p>Linux sunucu ortamlarında Docker mimarisiyle güvenilir dağıtım (Deployment) süreçleri kurmak ve esnek, dışa açık API çözümleri entegre etmek.</p>
+                        <div class="tags">
+                            <span>API</span><span>Linux</span><span>Docker</span><span>Deployment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Seçilmiş Çalışmalarım</h2>
+                    <p class="section-subtitle">Teknik derinliği ve görsel zarafeti sergileyen son projeler</p>
+                </div>
+
+                <div class="projects-list">
+                    <!-- Project 1 -->
+                    <div class="project-row reveal">
+                        <div class="project-content">
+                            <div class="project-meta">Fintech • 2025</div>
+                            <h3 class="project-title">Aura Finans Paneli</h3>
+                            <p class="project-desc">Yüksek net değere sahip bireyler için tasarlanmış birinci sınıf bir
+                                finans paneli. Karmaşık veri görselleştirmeleri, gerçek zamanlı soket bağlantıları ve
+                                özel karanlık mod tasarım sistemine sahiptir.</p>
+                            <div class="tags">
+                                <span>ASP.NET</span><span>TSQL</span><span>API</span><span>JS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="link-hover">Canlı Siteyi Gör →</a>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="mockup-frame glass-card">
+                                <div class="mockup-content aura-bg"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-row reverse reveal">
+                        <div class="project-content">
+                            <div class="project-meta">Yapay Zeka • 2024</div>
+                            <h3 class="project-title">Nexus Yapay Zeka Analitiği</h3>
+                            <p class="project-desc">Kurumsal akıllı modeller için etkileşimli bir analitik arayüz. Gelişmiş veri tabloları (data grids), ileri düzey filtreleme ve otonom AI-Agent entegrasyonları geliştirildi.</p>
+                            <div class="tags">
+                                <span>Python</span><span>AI-Agent</span><span>Linux</span><span>MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="link-hover">Canlı Siteyi Gör →</a>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="mockup-frame glass-card">
+                                <div class="mockup-content nexus-bg"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-row reveal">
+                        <div class="project-content">
+                            <div class="project-meta">Emlak • 2024</div>
+                            <h3 class="project-title">Onyx Lüks Konutları</h3>
+                            <p class="project-desc">Lüks emlak için görsel olarak etkileyici bir varış sayfası (landing page). Özellikle HTML5 & CSS3 tabanlı harika animasyonlara ve PHP tabanlı güvenilir arkaplan operasyonlarına odaklanıldı.</p>
+                            <div class="tags">
+                                <span>PHP</span><span>HTML5 & CSS3</span><span>JS</span><span>Deployment</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="link-hover">Canlı Siteyi Gör →</a>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="mockup-frame glass-card">
+                                <div class="mockup-content onyx-bg"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-row reverse reveal">
+                        <div class="project-content">
+                            <div class="project-meta">SaaS • 2023</div>
+                            <h3 class="project-title">Chroma Kurumsal Panel</h3>
+                            <p class="project-desc">Kapsamlı bir kurumsal yönetim ve API platformu. Güvenli veritabanı (TSQL) sorguları, ASP.NET mimarisi ve esnek Docker tabanlı otomasyonlar entegre edildi.</p>
+                            <div class="tags">
+                                <span>Docker</span><span>API</span><span>ASP.NET</span><span>TSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="link-hover">Canlı Siteyi Gör →</a>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="mockup-frame glass-card">
+                                <div class="mockup-content chroma-bg"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Kariyer Yolculuğu</h2>
+                    <p class="section-subtitle">Profesyonel deneyimler ve dönüm noktaları</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2023 — Günümüz</div>
+                            <h3 class="timeline-role">Kıdemli Full-Stack Geliştirici</h3>
+                            <div class="timeline-company">Elevate Tasarım Ajansı</div>
+                            <p>Kurumsal müşteriler için uçtan uca (full-stack) geliştirme süreçlerine liderlik edilmesi. Performanslı mikroservisler oluşturma, veritabanı yönetimi ve ön yüz entegrasyonu sağlanması.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2021 — 2023</div>
+                            <h3 class="timeline-role">Full-Stack Geliştirici</h3>
+                            <div class="timeline-company">Fintech Solutions A.Ş.</div>
+                            <p>Ticaret panelleri için güvenli API'lar ve arayüz geliştirmesi. Node.js backend servisleri ile React ön yüzünün performansının bütüncül olarak iyileştirilmesi.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-date">2019 — 2021</div>
+                            <h3 class="timeline-role">Web Geliştiricisi</h3>
+                            <div class="timeline-company">Kreatif Çekirdek A.Ş.</div>
+                            <p>Çeşitli e-ticaret girişimleri için duyarlı (responsive), yüksek dönüşüm sağlayan
+                                pazarlama web siteleri ve web uygulamaları tasarlanması.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-wrapper glass-card reveal">
+                    <div class="contact-content">
+                        <h2>Sıra dışı bir şeyler inşa etmeye hazır mısınız?</h2>
+                        <p>Şu anda tam zamanlı fırsatlara veya heyecan verici bağımsız projelere açığım. Birlikte nasıl
+                            çalışabileceğimizi konuşalım.</p>
+
+                        <div class="contact-actions">
+                            <button id="copy-email" class="copy-email-btn" aria-label="E-posta adresini kopyala">
+                                <span class="email-text">hello@onursozeri.dev</span>
+                                <span class="copy-icon">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </span>
+                            </button>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" aria-label="GitHub" class="social-link">GitHub</a>
+                            <a href="#" aria-label="LinkedIn" class="social-link">LinkedIn</a>
+                            <a href="#" aria-label="Twitter" class="social-link">Twitter</a>
+                            <a href="#" aria-label="CodePen" class="social-link">CodePen</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">Onur<span>.</span></div>
+            <div class="footer-text">
+                &copy; <span id="year"></span> Onur SÖZERİ. Tüm hakları saklıdır.<br>
+                Hassasiyet ve kod ile üretilmiştir.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">E-posta panoya kopyalandı!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
